@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="title desc">
+  <title id="title">Gio Khvedelidze</title>
+  <desc id="desc">Backend development · Python tools. A slate banner with blue accents and an abstract code motif.</desc>
+  <rect width="960" height="240" rx="16" fill="#0f172a"/>
+  <rect x="1" y="1" width="958" height="238" rx="15" fill="none" stroke="#334155"/>
+  <rect x="48" y="44" width="48" height="4" rx="2" fill="#60a5fa"/>
+  <text x="48" y="119" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="55" font-weight="700" letter-spacing="-1.6">Gio Khvedelidze</text>
+  <text x="49" y="168" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="28">Backend development · Python tools</text>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M773 76 731 120 773 164 M851 76 893 120 851 164" stroke="#60a5fa" stroke-width="5"/>
+    <path d="M826 65 798 175" stroke="#334155" stroke-width="5"/>
+  </g>
+  <circle cx="896" cy="44" r="4" fill="#60a5fa"/>
+</svg>
