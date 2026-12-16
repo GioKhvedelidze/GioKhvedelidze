@@ -5,7 +5,7 @@ Hi, I’m Gio. I build backend applications with C# and .NET, and explore Python
 ### Technologies
 
 **Backend** · C# · .NET · ASP.NET Core · Entity Framework Core · SQLite  
-**Python & AI tools** · Python · Gradio
+**Python Automation & AI tools** · Python · Gradio
 
 ### Selected projects
 
