@@ -1,4 +1,4 @@
-![Gio Khvedelidze — Backend development · Python tools](assets/banner.svg)
+![Gio Khvedelidze — Backend development · Python tools](banner.svg)
 
 Hi, I’m Gio. I build backend applications with C# and .NET, and Python for automation and AI.
 
